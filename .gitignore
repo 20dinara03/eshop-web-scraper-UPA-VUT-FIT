@@ -1,0 +1,17 @@
+﻿node_modules/
+build/
+target/
+venv/
+.venv/
+__pycache__/
+.idea/
+.dart_tool/
+*.exe
+*.zip
+*.ova
+*.mp4
+*.apk
+Library/
+Temp/
+Logs/
+service-account-key.json

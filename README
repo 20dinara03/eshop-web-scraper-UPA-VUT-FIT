@@ -1,0 +1,25 @@
+# README
+
+## Název týmu
+Tým xlebed11
+
+## Seznam řešitelů
+- xgarip00 (Bc. Dinara Garipova)
+- xlebed11 (Bc. Anastasiia Lebedenko)
+- xvodak06 (Bc. Jindřich Vodák)
+
+## URL a název e-shopu
+- URL: https://www.chainreactioncycles.com/bikes/mountain-bikes
+- Název e-shopu: Chain Reaction
+
+## Význam sloupců ve výstupu TSV
+| Sloupec               | Význam                                                      |
+|----------------------|-----------------------------------------------------------|
+| Product Name         | Název produktu, jak je uveden na e-shopu                  |
+| Price                | Cena produktu v měně, kterou e-shop používá               |
+| Colour               | Barva produktu, pokud je dostupná                          |
+| Available Sizes      | Seznam dostupných velikostí produktu oddělených čárkami     |
+| Description          | Krátký popis produktu, jak je uveden na e-shopu           |
+
+## Poznámky
+- Vzhledem k tomu, že kód běží nějakou delší dobu, byly přidány výstupy, které pomáhají sledovat proces provádění skriptu.
